@@ -1,1 +1,1 @@
-gti
+print("Hello World!")
