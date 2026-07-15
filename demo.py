@@ -1,1 +1,1 @@
-gti
+print("Xin chao the gioi")
